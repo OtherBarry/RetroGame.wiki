@@ -1,1 +1,1 @@
-Fuck Bitches Get Money
+By Charlie Wilson & Remington Lim
